@@ -1,0 +1,4 @@
+id_slot,status,waktu_rekam,status_menginap,keakuratan,waktu_kirim,waktu_terima,lokasi
+Slot_A1,Kosong,2026-06-20 17:31:05,tidak,100.0,2026-06-20 17:31:06,2026-06-20 17:31:05,Menara P1
+Slot_A2,Terisi,2026-06-20 17:31:09,ya,100.0,2026-06-20 17:31:10,2026-06-20 17:31:10,Menara P1
+Slot_A3,Kosong,2026-06-20 17:31:14,tidak,100.0,2026-06-20 17:31:15,2026-06-20 17:31:14,Menara P1
